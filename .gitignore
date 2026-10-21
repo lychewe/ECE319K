@@ -1,0 +1,9 @@
+Debug/
+Release/
+*.out
+*.obj
+*.o
+*.map
+*.d
+.DS_Store
+*.zip
